@@ -6,6 +6,13 @@ defmodule UeberauthFakeOidcc.MixProject do
       app: :ueberauth_fake_oidcc,
       version: "0.1.2",
       elixir: ">= 1.16.0 and < 2.0.0",
+      description: "An implementation of Ueberauth.Strategy for use in development environments, which allows specifying email and roles on each login.",
+      package: [
+        licenses: ["MIT"],
+        links: %{
+          "GitHub" => "https://github.com/skyqrose/ueberauth_fake_oidcc"
+        }
+      ],
       deps: deps()
     ]
   end

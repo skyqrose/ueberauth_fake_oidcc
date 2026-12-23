@@ -1,6 +1,6 @@
 defmodule Ueberauth.Strategy.FakeOidcc do
   use Ueberauth.Strategy, ignores_csrf_attack: true
-  use Phoenix.Controller
+  import Phoenix.Controller
 
   alias Ueberauth.Strategy.Helpers
 

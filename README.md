@@ -2,6 +2,8 @@
 
 An implementation of [Ueberauth.Strategy](https://hexdocs.pm/ueberauth/Ueberauth.Strategy.html) for use in development environments, which allows specifying email and roles on each login.
 
+Hex: [ueberauth_fake_oidcc](https://hex.pm/packages/ueberauth_fake_oidcc)
+
 <img src="screenshot.png" alt="Basic log in page. Input for email. Checkboxes for roles to assign. And a submit button." />
 
 In order to fit the different ways that apps tend to use OIDCC, there are some configuration options. However, this library does not attempt to accurately mimic all of the features and configurability of OIDCC. If there's a feature you need that's missing, open an issue.
@@ -12,7 +14,7 @@ In order to fit the different ways that apps tend to use OIDCC, there are some c
 # mix.exs
 def deps do
   [
-    {:ueberauth_fake_oidcc, github: "skyqrose/ueberauth_fake_oidcc", tag: "v0.1.2", only: [:dev, :test]},
+    {:ueberauth_fake_oidcc, github: "skyqrose/ueberauth_fake_oidcc", tag: "v0.1.3", only: [:dev, :test]},
   ]
 end
 
